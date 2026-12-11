@@ -11,7 +11,11 @@ services:
     #    target: /dev/shm
     #    tmpfs:
     #      size: 134217728 # 128*2^20 bytes = 128Mb
+    ports:
+      - 5432:5432
     environment:
+      POSTGRES_DB: wHomieBase
+      POSTGRES_USER: johnsmith
       POSTGRES_PASSWORD: example
 
   adminer:
