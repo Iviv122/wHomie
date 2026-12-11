@@ -3,13 +3,15 @@ using wHomie.Models;
 
 namespace wHomie.Contexts
 {
-    public class CourseContext : DbContext
+    public class ContentContext : DbContext
     {
-        public CourseContext(DbContextOptions<CourseContext> options)
+        public ContentContext(DbContextOptions<ContentContext> options)
             : base(options)
         {
         }
 
         public DbSet<CourseItem> Movie { get; set; } = default!;
+
+        public DbSet<TaskItem> Tasks { get; set; } = default!;
     }
 }
